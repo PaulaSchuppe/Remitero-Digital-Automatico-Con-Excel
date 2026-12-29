@@ -37,3 +37,5 @@ Una de sus principales características es la posibilidad de reutilizar hojas de
 ## Impacto y resultados esperados
 
 La implementación del remitero digital permite optimizar una tarea administrativa cotidiana, reduciendo la intervención manual, mejorando la consistencia de la información entre ejemplares y disminuyendo la dependencia de formularios físicos.
+
+https://drive.google.com/file/d/1NeDlIY1KsEyVxCPy80uW1bWTdUYyz8M8/view?usp=drive_link 
