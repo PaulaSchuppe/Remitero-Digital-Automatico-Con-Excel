@@ -3,7 +3,7 @@
 
 ## Descripción del proyecto
 
-Sistema automatizado de emisión y gestión de remitos desarrollado en Microsoft Excel, con funcionalidades implementadas mediante VBA (Visual Basic for Applications).
+Sistema automatizado de emisión y gestión de remitos desarrollado en Microsoft Excel, con funcionalidades implementadas mediante VBA (Visual Basic for Applications) para la gestion de combustible en el área de logistica.
 
 El proyecto surge de la necesidad de agilizar el proceso de emisión de remitos, reducir tiempos y disminuir el consumo de insumos, reemplazando la compra frecuente de remiteros físicos por un sistema de generación e impresión digital.
 
